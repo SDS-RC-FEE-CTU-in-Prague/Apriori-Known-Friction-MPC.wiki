@@ -9,6 +9,7 @@ Q_u = \begin{pmatrix} 150 & 0 \\ 0 & 150 \end{pmatrix}
 ```math
 R = \begin{pmatrix} 50 & 0 \\ 0 & 50 \end{pmatrix}
 ```
+Prediction horizon of the MPC is $N = 10$.
 
 ### Stanley Control Law
 | Parameter | Value |
