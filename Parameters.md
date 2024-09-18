@@ -1,4 +1,4 @@
-## Vehicle model parameters
+## Control parameters
 ### MPC tuning parameters
 ```math
 Q = \begin{pmatrix} 0.5 & 0 & 0 & 0 \\ 0 & 100 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 10 \end{pmatrix}
@@ -18,7 +18,7 @@ R = \begin{pmatrix} 50 & 0 \\ 0 & 50 \end{pmatrix}
 | $k_{soft}$ | 1 |
 
 
-## Tuning parameters
+## Vehicle model parameters
 | Parameter | Value | Unit |
 | ---- | ---- | ---- |
 | $l_F$ | 0.3 | m |
@@ -29,6 +29,3 @@ R = \begin{pmatrix} 50 & 0 \\ 0 & 50 \end{pmatrix}
 | $I_z$ | 1.2562 | kg $\cdot$ m $^\textnormal{2}$ |
 | $\tau_F$ | 0.5 | s $^{-1}$ |
 | $\tau_R$ | 0.5 | s $^{-1}$ |
-
-
-## Experimental setup
